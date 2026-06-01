@@ -23,7 +23,7 @@ Built for the typical "I just pointed a fresh domain at Vercel, get it indexed" 
 ## Install
 
 ```bash
-git clone https://github.com/brkrose/verify-new-domain.git
+git clone https://github.com/brookebuildsstuff/verify-new-domain.git
 sudo cp verify-new-domain/bin/verify-new-domain /usr/local/bin/
 # or symlink it into a ~/bin on your PATH
 ```
